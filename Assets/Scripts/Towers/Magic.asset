@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ffdc4a2c4dba8249b9c37b048aa4ba5, type: 3}
+  m_Name: Magic
+  m_EditorClassIdentifier: Assembly-CSharp::TowerClass
+  towerPrefab: {fileID: 8625177092007352492, guid: b2c90031ec6ccbc4d8323c72793ff805, type: 3}
+  cost: 35
+  range: 0.18
+  fireRate: 0.6
+  damage: 3
+  fireSound: {fileID: 8300000, guid: 990dfa4f3782c86449a46e7eec3ee93f, type: 3}
+  hitSound: {fileID: 8300000, guid: fbe7b3ce4eea41f4782c94865db2dee5, type: 3}
+  projectile: {fileID: 5830202722211496120, guid: 15f8e2ff6d695f64d8da110ed119802d, type: 3}
+  towerName: Magic
+  baseSplash: 0
+  splashMultiplierPerLevel: 0
+  baseSlow: 0.35
+  slowMultiplierPerLevel: 1.2
+  baseSlowDuration: 2
+  slowDurationMultiplierPerLevel: 1.08
+  maxUpgradeLevel: 3
+  upgradeCostMultiplier: 1.5
+  damageIncreasePerLevel: 2.5
+  rangeIncreasePerLevel: 0
+  fireRateIncreasePerLevel: 0
+  level2Prefab: {fileID: 8625177092007352492, guid: 658ee9cc01ddd1748a61ef4710eb3605, type: 3}
+  level3Prefab: {fileID: 8625177092007352492, guid: 1b117ad596c94a84bac13e8fa4e93864, type: 3}

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82a7ccd55add8ba45a2d60426fe6fdc4, type: 3}
+  m_Name: CrabLv3
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyClass
+  enemy: {fileID: 7098798090706229451, guid: 0a6ed3d343f3cf24797c4d1561889a45, type: 3}
+  id: CrabLv3
+  health: 67
+  speed: 3
+  attack: 8
+  reward: 16

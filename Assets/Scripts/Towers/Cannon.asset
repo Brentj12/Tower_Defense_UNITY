@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ffdc4a2c4dba8249b9c37b048aa4ba5, type: 3}
+  m_Name: Cannon
+  m_EditorClassIdentifier: Assembly-CSharp::TowerClass
+  towerPrefab: {fileID: 212792267069353222, guid: 9905232dfe9550144ad8c669f8cfde6b, type: 3}
+  cost: 80
+  range: 0.2
+  fireRate: 0.5
+  damage: 6
+  fireSound: {fileID: 8300000, guid: a7e4350fdc17109468f8e85175966220, type: 3}
+  hitSound: {fileID: 8300000, guid: 506ba4a03e31f094f8cab235a395f548, type: 3}
+  projectile: {fileID: 1800867147887642165, guid: 77f5e9c3879571b47ab754f64f0779fc, type: 3}
+  towerName: Cannon
+  baseSplash: 0.06
+  splashMultiplierPerLevel: 1.095
+  baseSlow: 0
+  slowMultiplierPerLevel: 0
+  baseSlowDuration: 0
+  slowDurationMultiplierPerLevel: 0
+  maxUpgradeLevel: 3
+  upgradeCostMultiplier: 1.7
+  damageIncreasePerLevel: 4
+  rangeIncreasePerLevel: 0
+  fireRateIncreasePerLevel: 0
+  level2Prefab: {fileID: 212792267069353222, guid: a350d91a77dadda45834b0dfeacc3956, type: 3}
+  level3Prefab: {fileID: 212792267069353222, guid: cc8c27871b5db5f4798eccad78da506f, type: 3}

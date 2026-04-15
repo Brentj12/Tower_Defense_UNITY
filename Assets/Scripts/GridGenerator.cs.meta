@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: e4b4a681bbcd63d4fa3e37f3888594c5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - grassTile: {fileID: 919132149155446097, guid: 444f21219fd49584d8ef608e584df191, type: 3}
+  - treeTile: {fileID: 919132149155446097, guid: 0a8cf616a165af946902c54864ba917b, type: 3}
+  - doubleTreeTile: {fileID: 919132149155446097, guid: 37bb8ba471aa06d468d3b6c485d0729a, type: 3}
+  - quadTreeTile: {fileID: 919132149155446097, guid: bf8c2395f013f6a45903de6e5e692b28, type: 3}
+  - rockTile: {fileID: 919132149155446097, guid: b73f85401e6b26a44a8050753bc4f7bc, type: 3}
+  - pathStraight: {fileID: 919132149155446097, guid: 5ce1bbcac7e576448a3cbb8f3c38bd81, type: 3}
+  - pathCorner: {fileID: 919132149155446097, guid: 2838b46464e67b743996d6af9a213389, type: 3}
+  - pathTJunction: {fileID: 919132149155446097, guid: 8c176e57e62174b4b8795a7c81c167e6, type: 3}
+  - pathCross: {fileID: 919132149155446097, guid: 8904826fdba9fdc4d91bdd267c2f4f95, type: 3}
+  - spawnPoint: {fileID: 919132149155446097, guid: 171e4598fc11ea64f9ad8caeb0eee8dd, type: 3}
+  - endPoint: {fileID: 919132149155446097, guid: 0be58def4caa1544d82933ae172e99aa, type: 3}
+  - bridgeTile: {fileID: 919132149155446097, guid: be62767fa32bf8f46a53447be1fa28b4, type: 3}
+  - riverStraight: {fileID: 919132149155446097, guid: 62bc9538804a9144ca102f967f00942c, type: 3}
+  - riverCorner: {fileID: 919132149155446097, guid: 8fc9dbb8f4692e142b635aa09eb63e00, type: 3}
+  - gridParent: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

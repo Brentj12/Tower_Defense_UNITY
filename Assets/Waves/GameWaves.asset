@@ -1,0 +1,313 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7eebd343e6ac71419505eda732e4afb, type: 3}
+  m_Name: GameWaves
+  m_EditorClassIdentifier: Assembly-CSharp::GameWaves
+  enemyWaveSpawnTimers:
+  - spawnTimer: 1.5
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 64572b2339a5e7543abc84504c7ea441, type: 2}
+      amount: 1
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 2
+  - spawnTimer: 1.5
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 64572b2339a5e7543abc84504c7ea441, type: 2}
+      amount: 1
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 2
+  - spawnTimer: 1.5
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 64572b2339a5e7543abc84504c7ea441, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 2
+  - spawnTimer: 1.5
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 1
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 2
+  - spawnTimer: 1.5
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 2
+  - spawnTimer: 1.5
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 64572b2339a5e7543abc84504c7ea441, type: 2}
+      amount: 1
+  - spawnTimer: 1.5
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 64572b2339a5e7543abc84504c7ea441, type: 2}
+      amount: 1
+  - spawnTimer: 1.5
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 7247d6ef6fb24104b985bfe1b4ba7d81, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 64572b2339a5e7543abc84504c7ea441, type: 2}
+      amount: 1
+  - spawnTimer: 1.3
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 7247d6ef6fb24104b985bfe1b4ba7d81, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 64572b2339a5e7543abc84504c7ea441, type: 2}
+      amount: 1
+  - spawnTimer: 1.3
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+      amount: 2
+  - spawnTimer: 1.2
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 7247d6ef6fb24104b985bfe1b4ba7d81, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 1
+  - spawnTimer: 1.2
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+      amount: 2
+  - spawnTimer: 1.2
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 7247d6ef6fb24104b985bfe1b4ba7d81, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 1
+  - spawnTimer: 1.1
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: 64572b2339a5e7543abc84504c7ea441, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+      amount: 2
+  - spawnTimer: 1.1
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 2
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 7247d6ef6fb24104b985bfe1b4ba7d81, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 3
+  - spawnTimer: 1
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 5
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 5
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 4
+  - spawnTimer: 1
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 5
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 5
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 5
+  - spawnTimer: 1
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 6
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 5
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 5
+    - enemyClass: {fileID: 11400000, guid: 7247d6ef6fb24104b985bfe1b4ba7d81, type: 2}
+      amount: 4
+  - spawnTimer: 0.9
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 6
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 6
+    - enemyClass: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+      amount: 5
+    - enemyClass: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+      amount: 3
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 5
+    - enemyClass: {fileID: 11400000, guid: 7247d6ef6fb24104b985bfe1b4ba7d81, type: 2}
+      amount: 5
+  - spawnTimer: 0.9
+    enemyWaves:
+    - enemyClass: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+      amount: 7
+    - enemyClass: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+      amount: 6
+    - enemyClass: {fileID: 11400000, guid: 4d60ba8c289a35642b6bc14d348099c5, type: 2}
+      amount: 1
+    - enemyClass: {fileID: 11400000, guid: 7247d6ef6fb24104b985bfe1b4ba7d81, type: 2}
+      amount: 6
+    - enemyClass: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+      amount: 4
+    - enemyClass: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
+      amount: 6
+  dragon: {fileID: 11400000, guid: 4d60ba8c289a35642b6bc14d348099c5, type: 2}
+  wolfLv1: {fileID: 11400000, guid: 64572b2339a5e7543abc84504c7ea441, type: 2}
+  wolfLv2: {fileID: 11400000, guid: a5598d9554b31904ea6c24166bb170eb, type: 2}
+  wolfLv3: {fileID: 11400000, guid: c22eaccff7313754fa68fc29e004e2e6, type: 2}
+  crabLv1: {fileID: 11400000, guid: 55f202ef3323ed8479c9042b2efd7ab7, type: 2}
+  crabLv2: {fileID: 11400000, guid: 0540aab91056f1d4bb7b2815b6d866ad, type: 2}
+  crabLv3: {fileID: 11400000, guid: 7247d6ef6fb24104b985bfe1b4ba7d81, type: 2}
+  batLv1: {fileID: 11400000, guid: ce7af8324ccd1314b97b7f35acf75405, type: 2}
+  batLv2: {fileID: 11400000, guid: 6a24cf64312f08546bd92b0e61af3c0d, type: 2}
+  batLv3: {fileID: 11400000, guid: f4013295808489443a41675096f6ad20, type: 2}
